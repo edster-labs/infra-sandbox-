@@ -1,6 +1,7 @@
 # Lab: Layer 3 DHCP Relay Topology
 
-<img width="2673" height="1705" alt="image" src="https://github.com/user-attachments/assets/a87c4f73-088b-450f-b60a-5928c996a53f" />
+<img width="2479" height="1571" alt="Layer3-DHCP-Relay-Architecture" src="https://github.com/user-attachments/assets/8a2fd254-b2d7-4954-9a4a-a481af06a208" />
+
 
 ## Layer 3 DHCP Relay Topology
 
