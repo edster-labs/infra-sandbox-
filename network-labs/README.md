@@ -24,6 +24,7 @@ The rest of this site houses the necessary side tracks—such as QEMU node imagi
 * 📄 **[Lab: Layer 3 DHCP Relay Topology](./dhcp-relay-concept-and-implementation.md)**
 * 📄 **[Lab: Layer 2 DHCP Relay Topology](./dhcp-relay-concept-with-layer2-switch.md)**
 * 📄 **[Project: The Inception Bridge & Isolated Routing Matrix](./inception-bridge-routing-project.md)**
+* 📄 **[Ipv6 To Do List](./ipv6-to-do-list.md)**
 * 📄 **[Project: Isolated Active Directory Multi-Homed Lab Environment](./isolated-ad-multihomed-env.md)**
 * 📄 **[Deploying High-Performance RDP Access on Isolated Linux Lab Nodes](./lubuntu-internet-rdp-bake.md)**
 * 📄 **[Root Guard Behavior Lab](./root_guard_behavior.md)**
