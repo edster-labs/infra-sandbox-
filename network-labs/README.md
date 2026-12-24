@@ -17,6 +17,7 @@ The rest of this site houses the necessary side tracks—such as QEMU node imagi
 
 <!-- toc -->
 ## 📁 Automatically Indexed Modules
+* 📄 **[Lab 1: Dual-Stack Addressing & IPv6 Static Routing](./Dual-Stack-addressing-and-IPv6-Static-Routing.md)**
 * 📄 **[Lab: EIGRP Multi-Router Architecture & Path Manipulation](./cisco-eigrp-routing-lab.md)**
 * 📄 **[Case Study: Multi-Area OSPFv2, HSRP Redundancy & Dual-ISP Failover](./cisco-ospfv2-multi-area.md)**
 * 📄 **[Case Study: OSPFv2 Single-Area Core Topology & VLSM Design](./cisco-ospfv2-single-area.md)**

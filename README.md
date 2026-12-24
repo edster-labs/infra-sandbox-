@@ -65,6 +65,7 @@
 <details style="cursor: pointer;">
 <summary style="font-weight: bold; color: #f1f5f9;">📁 [network-labs]</summary>
 <ul style="list-style-type: none; padding-left: 20px; margin-top: 4px;">
+<li style="margin-bottom: 4px; font-size: 17px;">├── <a href="./network-labs/Dual-Stack-addressing-and-IPv6-Static-Routing.md" style="font-weight: 600; font-size: 17px;">Dual-Stack-addressing-and-IPv6-Static-Routing.md</a> <span style="color: #cbd5e1; font-size: 17px;">... (Lab 1: Dual-Stack Addressing & IPv6 Static Routing)</span></li>
 <li style="margin-bottom: 4px; font-size: 17px;">├── <a href="./network-labs/cisco-eigrp-routing-lab.md" style="font-weight: 600; font-size: 17px;">cisco-eigrp-routing-lab.md</a> <span style="color: #cbd5e1; font-size: 17px;">... (Lab: EIGRP Multi-Router Architecture & Path Manipulation)</span></li>
 <li style="margin-bottom: 4px; font-size: 17px;">├── <a href="./network-labs/cisco-ospfv2-multi-area.md" style="font-weight: 600; font-size: 17px;">cisco-ospfv2-multi-area.md</a> <span style="color: #cbd5e1; font-size: 17px;">... (Case Study: Multi-Area OSPFv2, HSRP Redundancy & Dual-ISP Failover)</span></li>
 <li style="margin-bottom: 4px; font-size: 17px;">├── <a href="./network-labs/cisco-ospfv2-single-area.md" style="font-weight: 600; font-size: 17px;">cisco-ospfv2-single-area.md</a> <span style="color: #cbd5e1; font-size: 17px;">... (Case Study: OSPFv2 Single-Area Core Topology & VLSM Design)</span></li>
