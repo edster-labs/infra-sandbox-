@@ -3,12 +3,12 @@
 ## Lab 1: Dual-Stack Addressing & IPv6 Static Routing
 **Topology:** `Lubuntu-1` ── `R1` ── `R2` ── `Lubuntu-2`
 
-- [ ] Enable IPv6 routing globally on both routers (`ipv6 unicast-routing`)
-- [ ] Configure Global Unicast Addresses (`2001:db8:acad::/64` subnets) on all router interfaces
-- [ ] Override auto-generated Link-Local addresses with clean manual ones (`fe80::1` on R1, `fe80::2` on R2)
-- [ ] Configure dual-stack IPv4 + IPv6 addresses on both Lubuntu hosts
-- [ ] Configure floating and standard IPv6 static routes (`ipv6 route ...`) using both global next-hop and link-local + exit-interface syntax
-- [ ] **Verify:**
+- [x] Enable IPv6 routing globally on both routers (`ipv6 unicast-routing`)
+- [x] Configure Global Unicast Addresses (`2001:db8:acad::/64` subnets) on all router interfaces
+- [x] Override auto-generated Link-Local addresses with clean manual ones (`fe80::1` on R1, `fe80::2` on R2)
+- [x] Configure dual-stack IPv4 + IPv6 addresses on both Lubuntu hosts
+- [x] Configure floating and standard IPv6 static routes (`ipv6 route ...`) using both global next-hop and link-local + exit-interface syntax
+- [x] **Verify:** ([View Lab 1 Writeup & Verification](https://edster-labs.github.io/infra-sandbox-/network-labs/Dual-Stack-addressing-and-IPv6-Static-Routing.html))
   - `show ipv6 interface brief`
   - `show ipv6 route`
   - `show ipv6 neighbors` (NDP cache check)
