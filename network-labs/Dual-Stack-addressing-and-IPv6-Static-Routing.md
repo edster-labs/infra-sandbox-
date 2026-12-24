@@ -271,6 +271,6 @@ PING 2001:db8:acad:2::10 (2001:db8:acad:2::10) 56 data bytes
 ## 5. Key Lessons Learned
 
 * **Dual-Stack Independence:** IPv4 and IPv6 run completely separate routing tables (`show ip route` vs. `show ipv6 route`) and forwarding planes over the same physical interfaces.
-* **Aligned Addressing Scheme:** Mapping the 3rd IPv4 octet directly to the 4th IPv6 hextet (`10.1.1.0/24` $\leftrightarrow$ `2001:DB8:ACAD:1::/64`, `10.1.12.0/30` $\leftrightarrow$ `2001:DB8:ACAD:12::/64`, `10.1.2.0/24` $\leftrightarrow$ `2001:DB8:ACAD:2::/64`) makes dual-stack verification intuitive.
+* **Aligned Addressing Scheme:** Mapping the 3rd IPv4 octet directly to the 4th IPv6 hextet (`10.1.1.0/24` ↔ `2001:DB8:ACAD:1::/64`, `10.1.12.0/30` ↔ `2001:DB8:ACAD:12::/64`, `10.1.2.0/24` ↔ `2001:DB8:ACAD:2::/64`) makes dual-stack verification intuitive.
 * **Return Routes for Transit Links:** When pinging from a router without specifying a source interface, the router uses its egress transit IP (`10.1.12.1` / `2001:DB8:ACAD:12::1`) as the source—requiring end hosts to have routes back to both the remote LAN and the `12` transit network.
 * **Link-Local Reuse & Static Routing:** Because `FE80::/10` packets never leave their local wire, the same Link-Local address (`FE80::1` on `R1`, `FE80::2` on `R2`) can be reused across multiple interfaces on the same router. Consequently, IOS static routes using a Link-Local next-hop require an explicit exit interface, whereas GUA next-hops do not.
