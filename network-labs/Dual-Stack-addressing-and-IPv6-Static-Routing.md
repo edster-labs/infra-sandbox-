@@ -2,15 +2,12 @@
 
 <img width="2308" height="1415" alt="Dual-Stack-Addressing-and-IPv6-Static-Routing" src="https://github.com/user-attachments/assets/7b0f12ce-4202-4c9a-976f-d7d1bc2d25aa" />
 
-**Date Completed:** December 24, 2026  
 **Platform:** EVE-NG (Cisco IOSv + Lubuntu Linux Hosts)  
-**Skills Covered:** Dual-Stack IPv4/IPv6 Interface Addressing, Manual Link-Local Overrides (`FE80::/64`), IPv6 Static Routing (GUA & LLA Next-Hops), Linux Netplan Dual-Stack Configuration
+**Tasks completed:** Dual-Stack IPv4/IPv6 Interface Addressing, Manual Link-Local Overrides (`FE80::/64`), IPv6 Static Routing (GUA & LLA Next-Hops), Linux Netplan Dual-Stack Configuration
 
 ---
 
 ## 1. Lab Topology
-
-![Dual-Stack Addressing & IPv6 Static Routing Topology](./images/lab1-topology.png)
 
 ### Addressing Table
 
