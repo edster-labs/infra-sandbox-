@@ -1,7 +1,7 @@
 # 🌐 IPv6 EVE-NG Lab To-Do List
 
 ## Reference & Visual Study Aids
-- [x] **Interactive IPv6 Mindmap:** Built and deployed a collapsible, zoomable visual reference covering IPv6 address scopes, Cisco IOS interface commands, and SLAAC/NDP mechanics ([Open Interactive Mindmap](https://github.io))
+- [x] **Interactive IPv6 Mindmap:** Built and deployed a collapsible, zoomable visual reference covering IPv6 address scopes, Cisco IOS interface commands, and SLAAC/NDP mechanics  **Verify:** ([View Lab 1 Writeup & Verification](https://edster-labs.github.io/infra-sandbox-/network-labs/ipv6-mind_map.html))
 
 ---
 
@@ -13,7 +13,7 @@
 - [x] Override auto-generated Link-Local addresses with clean manual ones (`fe80::1` on R1, `fe80::2` on R2)
 - [x] Configure dual-stack IPv4 + IPv6 addresses on both Lubuntu hosts
 - [x] Configure floating and standard IPv6 static routes (`ipv6 route ...`) using both global next-hop and link-local + exit-interface syntax
-- [x] **Verify:** ([View Lab 1 Writeup & Verification](https://github.io))
+- [x]  **Verify:** ([View Lab 1 Writeup & Verification](https://edster-labs.github.io/infra-sandbox-/network-labs/Dual-Stack-addressing-and-IPv6-Static-Routing.html))
   - `show ipv6 interface brief`
   - `show ipv6 route`
   - `show ipv6 neighbors` (NDP cache check)
