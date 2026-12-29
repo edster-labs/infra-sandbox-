@@ -1,18 +1,33 @@
 # IPv6 Concept Map
 
-<section style="max-width: 720px !important; margin: 0 0 2rem 0; padding: 1.25rem 1.5rem; background: #181825; border-left: 4px solid #89b4fa; border-radius: 6px; font-family: system-ui, -apple-system, sans-serif;">
-  <p style="margin: 0; color: #cdd6f4; font-size: 1rem; line-height: 1.6;">
-    An interactive, collapsible visual guide to all IPv6 address classifications, concrete Cisco IOS configuration commands and host address generation mechanics.
-  </p>
+<section style="max-width: 720px !important; margin: 0 0 24px 0 !important;">
+  <p>An interactive, collapsible visual guide to all IPv6 address types, Cisco IOS configuration commands and host address generation mechanics.</p>
 </section>
 
 <style>
+.markmap-wrapper {
+  width: 94vw !important;
+  max-width: 1600px !important;
+  margin-left: calc(50% - 47vw) !important;
+  margin-top: 16px !important;
+  margin-bottom: 32px !important;
+}
+.markmap {
+  width: 100% !important;
+  height: 82vh !important;
+  min-height: 750px !important;
+  background: #181825 !important;
+  border: 1px solid #313244 !important;
+  border-radius: 10px !important;
+  overflow: hidden !important;
+}
 .markmap > svg { width: 100% !important; height: 100% !important; }
 .markmap-foreign, .markmap-foreign div { color: #e2e8f0 !important; }
-.markmap-foreign code { background: #313244 !important; color: #89b4fa !important; }
+.markmap-foreign code { background: #313244 !important; color: #89b4fa !important; padding: 2px 5px !important; border-radius: 4px !important; }
 </style>
 
-<div class="markmap" style="height: 680px; width: 100%; background: #1e1e2e; border-radius: 8px;">
+<div class="markmap-wrapper">
+<div class="markmap" data-depth="2">
 <script type="text/template">
 - IPv6 Concept Map
   - Address Types & Scopes
@@ -75,6 +90,7 @@
       - LLA Next-Hop MUST specify exit interface
       - OSPFv3 and EIGRPv6 form neighbors over LLA
 </script>
+</div>
 </div>
 
 <script src="https://cdn.jsdelivr.net/npm/markmap-autoloader"></script>
