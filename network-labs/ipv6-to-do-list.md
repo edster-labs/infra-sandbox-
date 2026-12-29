@@ -1,7 +1,8 @@
 # 🌐 IPv6 EVE-NG Lab To-Do List
 
 ## Reference & Visual Study Aids
-- [x] **Interactive IPv6 Mindmap:** Built and deployed a collapsible, zoomable visual reference covering IPv6 address scopes, Cisco IOS interface commands, and SLAAC/NDP mechanics  **Verify:** ([View Lab 1 Writeup & Verification](https://edster-labs.github.io/infra-sandbox-/network-labs/ipv6-mind_map.html))
+- [x] **Interactive IPv6 Mindmap:** Built and deployed a collapsible, zoomable visual reference covering IPv6 address scopes, Cisco IOS interface commands, and SLAAC/NDP mechanics
+- [x] **Verify:** ([Open Interactive IPv6 Mindmap](https://edster-labs.github.io/infra-sandbox-/network-labs/ipv6-mind_map.html))
 
 ---
 
