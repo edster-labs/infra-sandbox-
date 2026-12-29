@@ -6,9 +6,11 @@
 
 <style>
 .markmap-wrapper {
-  width: 94vw !important;
-  max-width: 1600px !important;
-  margin-left: calc(50% - 47vw) !important;
+  position: relative !important;
+  width: 96vw !important;
+  max-width: none !important;
+  left: 50% !important;
+  transform: translateX(-50%) !important;
   margin-top: 16px !important;
   margin-bottom: 32px !important;
 }
