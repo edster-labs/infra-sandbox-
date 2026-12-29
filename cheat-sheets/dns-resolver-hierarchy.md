@@ -1,9 +1,9 @@
 # DNS Resolver Hierarchy
 
 <section style="max-width: 720px !important; margin: 0 0 2rem 0; padding: 1.25rem 1.5rem; background: #181825; border-left: 4px solid #89b4fa; border-radius: 6px; font-family: system-ui, -apple-system, sans-serif;">
-  <p style="margin: 0; color: #cdd6f4; font-size: 1rem; line-height: 1.6;">
-    My visual sequence breakdown of a recursive DNS resolution flow—tracing how a client query traverses the local resolver, Root (<code>.</code>), TLD (<code>.com</code>), and Authoritative nameservers on a cold cache.
-  </p>
+<p style="margin: 0; color: #cdd6f4; font-size: 1rem; line-height: 1.6;">
+My visual sequence breakdown of a recursive DNS resolution flow—tracing how a client query traverses the local resolver, Root (<code>.</code>), TLD (<code>.com</code>), and Authoritative nameservers on a cold cache.
+</p>
 </section>
 
 <style>
@@ -96,12 +96,14 @@ sequenceDiagram
     Resolver->>Client: Resolver returns IP:<br/>93.184.216.34
 </script>
 
-<script type="module">
-import mermaid from 'https://jsdelivr.net';
-mermaid.initialize({ startOnLoad: false, securityLevel: 'loose' });
-const source = document.getElementById('mermaid-source').textContent.trim();
-const { svg } = await mermaid.render('dns-sequence-svg', source);
-document.getElementById('mermaid-target').innerHTML = svg;
+<script src="https://unpkg.com"></script>
+<script>
+document.addEventListener('DOMContentLoaded', async () => {
+  mermaid.initialize({ startOnLoad: false, securityLevel: 'loose' });
+  const source = document.getElementById('mermaid-source').textContent.trim();
+  const { svg } = await mermaid.render('dns-sequence-svg', source);
+  document.getElementById('mermaid-target').innerHTML = svg;
+});
 </script>
 
 <script>
@@ -120,4 +122,3 @@ document.addEventListener('fullscreenchange', () => {
   }
 });
 </script>
-
