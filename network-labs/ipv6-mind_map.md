@@ -1,4 +1,4 @@
-# IPv6 Concept Map
+# Interactive IPv6 Mindmap
 
 <section style="max-width: 720px !important; margin: 0 0 24px 0 !important;">
   <p>An interactive, collapsible visual guide to all IPv6 address types, Cisco IOS configuration commands and host address generation mechanics.</p>
