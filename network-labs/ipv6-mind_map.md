@@ -1,5 +1,6 @@
 # IPv6 mindmap
 
+
 ```mermaid
 mindmap
   root((IPv6 Concept Map))
