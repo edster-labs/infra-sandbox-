@@ -8,6 +8,7 @@
 
 <!-- toc -->
 ## 📁 Automatically Indexed Modules
+* 📄 **[DNS Resolver Hierarchy](./dns-resolver-hierarchy.md)**
 * 📄 **[Linux Network Administration: Building Isolated DHCP Core Nodes](./linux-dhcp-dnsmasq-setup.md)**
 * 📄 **[Linux Network Administration: Interface IP & Route Management](./linux-ip-route-cheat-sheet.md)**
 * 📄 **[Linux Netplan Interface Configuration](./linux-netplan-configuration.md)**

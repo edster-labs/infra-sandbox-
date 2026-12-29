@@ -30,6 +30,7 @@
 <details style="cursor: pointer;">
 <summary style="font-weight: bold; color: #f1f5f9;">📁 [cheat-sheets]</summary>
 <ul style="list-style-type: none; padding-left: 20px; margin-top: 4px;">
+<li style="margin-bottom: 4px; font-size: 17px;">├── <a href="./cheat-sheets/dns-resolver-hierarchy.md" style="font-weight: 600; font-size: 17px;">dns-resolver-hierarchy.md</a> <span style="color: #cbd5e1; font-size: 17px;">... (DNS Resolver Hierarchy)</span></li>
 <li style="margin-bottom: 4px; font-size: 17px;">├── <a href="./cheat-sheets/linux-dhcp-dnsmasq-setup.md" style="font-weight: 600; font-size: 17px;">linux-dhcp-dnsmasq-setup.md</a> <span style="color: #cbd5e1; font-size: 17px;">... (Linux Network Administration: Building Isolated DHCP Core Nodes)</span></li>
 <li style="margin-bottom: 4px; font-size: 17px;">├── <a href="./cheat-sheets/linux-ip-route-cheat-sheet.md" style="font-weight: 600; font-size: 17px;">linux-ip-route-cheat-sheet.md</a> <span style="color: #cbd5e1; font-size: 17px;">... (Linux Network Administration: Interface IP & Route Management)</span></li>
 <li style="margin-bottom: 4px; font-size: 17px;">├── <a href="./cheat-sheets/linux-netplan-configuration.md" style="font-weight: 600; font-size: 17px;">linux-netplan-configuration.md</a> <span style="color: #cbd5e1; font-size: 17px;">... (Linux Netplan Interface Configuration)</span></li>
