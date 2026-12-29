@@ -1,7 +1,9 @@
 # Interactive IPv6 Mindmap
 
-<section style="max-width: 720px !important; margin: 0 0 24px 0 !important;">
-  <p>An interactive, collapsible visual guide to all IPv6 address types, Cisco IOS configuration commands and host address generation mechanics.</p>
+<section style="max-width: 720px !important; margin: 0 0 2rem 0; padding: 1.25rem 1.5rem; background: #181825; border-left: 4px solid #89b4fa; border-radius: 6px; font-family: system-ui, -apple-system, sans-serif;">
+  <p style="margin: 0; color: #cdd6f4; font-size: 1rem; line-height: 1.6;">
+    My interactive, collapsible visual guide to all IPv6 address classifications, concrete Cisco IOS configuration commands, host address generation mechanics, and CCNA protocol relationships.
+  </p>
 </section>
 
 <style>
@@ -13,22 +15,55 @@
   transform: translateX(-50%) !important;
   margin-top: 16px !important;
   margin-bottom: 32px !important;
-}
-.markmap {
-  width: 100% !important;
-  height: 82vh !important;
-  min-height: 750px !important;
   background: #181825 !important;
   border: 1px solid #313244 !important;
   border-radius: 10px !important;
   overflow: hidden !important;
 }
+.markmap-wrapper:fullscreen {
+  width: 100vw !important;
+  height: 100vh !important;
+  left: 0 !important;
+  transform: none !important;
+  margin: 0 !important;
+  border: none !important;
+  border-radius: 0 !important;
+}
+.markmap {
+  width: 100% !important;
+  height: 82vh !important;
+  min-height: 750px !important;
+}
+.markmap-wrapper:fullscreen .markmap {
+  height: 100vh !important;
+}
 .markmap > svg { width: 100% !important; height: 100% !important; }
 .markmap-foreign, .markmap-foreign div { color: #e2e8f0 !important; }
 .markmap-foreign code { background: #313244 !important; color: #89b4fa !important; padding: 2px 5px !important; border-radius: 4px !important; }
+.mm-fs-btn {
+  position: absolute !important;
+  top: 12px !important;
+  right: 12px !important;
+  z-index: 20 !important;
+  background: #313244 !important;
+  color: #cdd6f4 !important;
+  border: 1px solid #45475a !important;
+  border-radius: 6px !important;
+  padding: 6px 12px !important;
+  font-size: 13px !important;
+  font-family: system-ui, -apple-system, sans-serif !important;
+  cursor: pointer !important;
+  transition: background 0.15s ease, border-color 0.15s ease !important;
+}
+.mm-fs-btn:hover {
+  background: #45475a !important;
+  border-color: #89b4fa !important;
+  color: #ffffff !important;
+}
 </style>
 
-<div class="markmap-wrapper">
+<div class="markmap-wrapper" id="mm-container">
+<button type="button" class="mm-fs-btn" id="mm-fs-toggle" onclick="toggleMarkmapFullscreen()">⛶ Fullscreen</button>
 <div class="markmap" data-depth="2">
 <script type="text/template">
 - IPv6 Concept Map
@@ -96,3 +131,19 @@
 </div>
 
 <script src="https://cdn.jsdelivr.net/npm/markmap-autoloader"></script>
+<script>
+function toggleMarkmapFullscreen() {
+  const el = document.getElementById('mm-container');
+  if (!document.fullscreenElement) {
+    el.requestFullscreen().catch(() => {});
+  } else {
+    document.exitFullscreen();
+  }
+}
+document.addEventListener('fullscreenchange', () => {
+  const btn = document.getElementById('mm-fs-toggle');
+  if (btn) {
+    btn.textContent = document.fullscreenElement ? '✕ Exit Fullscreen' : '⛶ Fullscreen';
+  }
+});
+</script>
