@@ -72,6 +72,30 @@ My visual sequence breakdown of a recursive DNS resolution flow—tracing how a 
 </div>
 
 <script type="text/template" id="mermaid-source">
+%%{init: { 'theme': 'dark', 'themeVariables': { 'fontSize': '18px', 'actorFontSize': '18px', 'noteFontSize': '15px', 'messageFontSize': '15px', 'darkMode': true, 'background': '#181825', 'primaryColor': '#1e1e2e', 'primaryTextColor': '#cdd6f4', 'primaryBorderColor': '#45475a', 'lineColor': '#94a3b8', 'noteBkgColor': '#2e2418', 'noteTextColor': '#f9e2af', 'noteBorderColor': '#b45309' } } }%%
+sequenceDiagram
+    autonumber
+    actor Client as (Browser/OS)
+    participant Resolver as DNS RESOLVER
+    participant Root as 1. ROOT (.)
+    participant TLD as 2. TLD (.com)
+    participant Auth as 3. AUTH SERVER
+
+    Client->>Resolver: Client asks Resolver<br/>for "example.com"
+    
+    Note over Resolver, Auth: Loop triggers if Resolver has cold cache
+    Resolver->>Root: Resolver asks Root<br/>for "example.com"
+    Root-->>Resolver: Root replies:<br/>"Go ask .com TLD at [IP]"
+    
+    Resolver->>TLD: Resolver asks TLD<br/>for "example.com"
+    TLD-->>Resolver: TLD replies:<br/>"Go ask Authoritative at [IP]"
+    
+    Resolver->>Auth: Resolver asks Auth for<br/>"example.com" A Record
+    Auth-->>Resolver: Auth replies:<br/>"IP is 93.184.216.34"
+    
+    Resolver->>Client: Resolver returns IP:<br/>93.184.216.34
+</script>
+
 <script>
 const s = document.createElement('script');
 s.src = 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js';
