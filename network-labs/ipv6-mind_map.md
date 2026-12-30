@@ -1,6 +1,6 @@
 # Interactive IPv6 Mindmap
 
-<section style="max-width: 720px !important; margin: 0 0 2rem 0; padding: 1.25rem 1.5rem; background: #181825; border-left: 4px solid #89b4fa; border-radius: 6px; font-family: system-ui, -apple-system, sans-serif;">
+<section style="max-width: 820px !important; margin: 0 0 2rem 0; padding: 1.25rem 1.5rem; background: #181825; border-left: 4px solid #89b4fa; border-radius: 6px; font-family: system-ui, -apple-system, sans-serif;">
   <p style="margin: 0 0 0.75rem 0; color: #cdd6f4; font-size: 1rem; line-height: 1.6;">
     My interactive, collapsible visual guide to all IPv6 address classifications, concrete Cisco IOS configuration commands and host address generation mechanics.
   </p>
