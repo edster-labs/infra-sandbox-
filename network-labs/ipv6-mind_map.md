@@ -2,7 +2,7 @@
 
 <section style="max-width: 720px !important; margin: 0 0 2rem 0; padding: 1.25rem 1.5rem; background: #181825; border-left: 4px solid #89b4fa; border-radius: 6px; font-family: system-ui, -apple-system, sans-serif;">
   <p style="margin: 0; color: #cdd6f4; font-size: 1rem; line-height: 1.6;">
-    My interactive, collapsible visual guide to all IPv6 address classifications, concrete Cisco IOS configuration commands, host address generation mechanics, and CCNA protocol relationships.
+    My interactive, collapsible visual guide to all IPv6 address classifications, concrete Cisco IOS configuration commands and host address generation mechanics.
   </p>
 </section>
 
@@ -81,6 +81,8 @@
         - `FF01::` Interface-Local
         - `FF02::` Link-Local
         - `FF05::` Site-Local
+        - `FF08::` Organisation-Local
+        - `FF0E::` Global Routable across public Internet
       - Well-Known Link-Local
         - `FF02::1` All Nodes
         - `FF02::2` All Routers
@@ -116,9 +118,9 @@
       - Insert `FFFE` in middle
       - Invert 7th bit (Universal/Local)
     - SLAAC 3-Phase Workflow
-      - Phase 1 (NDP): RS (`FF02::2`) & RA (`FF02::1`) - Learns Prefix & Gateway
+      - Phase 1 (NDP): RS (`FF02::2`) ICMPv6 type 133 & RA (`FF02::1`) type 134 - Learns Prefix & Gateway
       - Phase 2 (IID): EUI-64 or Random Interface ID
-      - Phase 3 (NDP): DAD via NS (`FF02::1:FFxx:xxxx`)
+      - Phase 3 (NDP): DAD via NS ICMPv6 type 135 (`FF02::1:FFxx:xxxx`)
     - Solicited-Node Multicast Derivation
       - Fixed Prefix: `FF02::1:FF`
       - Appends last 24 bits (6 hex digits) of Unicast IP
