@@ -1,9 +1,16 @@
 # Interactive IPv6 Mindmap
 
 <section style="max-width: 720px !important; margin: 0 0 2rem 0; padding: 1.25rem 1.5rem; background: #181825; border-left: 4px solid #89b4fa; border-radius: 6px; font-family: system-ui, -apple-system, sans-serif;">
-  <p style="margin: 0; color: #cdd6f4; font-size: 1rem; line-height: 1.6;">
+  <p style="margin: 0 0 0.75rem 0; color: #cdd6f4; font-size: 1rem; line-height: 1.6;">
     My interactive, collapsible visual guide to all IPv6 address classifications, concrete Cisco IOS configuration commands and host address generation mechanics.
   </p>
+  <p style="margin: 0 0 0.35rem 0; color: #89b4fa; font-size: 0.95rem; font-weight: 600;">
+    Key Notes — Neighbor Advertisement (NA, ICMPv6 Type 136):
+  </p>
+  <ol style="margin: 0; padding-left: 1.25rem; color: #cdd6f4; font-size: 0.95rem; line-height: 1.6;">
+    <li><strong>In DAD:</strong> Receiving an NA (Type 136) means a duplicate address conflict occurred (silence = success).</li>
+    <li><strong>In ARP Replacement:</strong> Receiving an NA (Type 136) delivers the neighbor's MAC address so communication can begin.</li>
+  </ol>
 </section>
 
 <style>
@@ -121,6 +128,9 @@
       - Phase 1 (NDP): RS (`FF02::2`) ICMPv6 type 133 & RA (`FF02::1`) type 134 - Learns Prefix & Gateway
       - Phase 2 (IID): EUI-64 or Random Interface ID
       - Phase 3 (NDP): DAD via NS ICMPv6 type 135 (`FF02::1:FFxx:xxxx`)
+    - NDP Layer 2 Resolution (Replaces IPv4 ARP)
+      - NS (Type 135): Sent to target's Solicited-Node Multicast (`FF02::1:FFxx:xxxx`) asking for MAC
+      - NA (Type 136): Sent unicast back to requester with target's MAC address
     - Solicited-Node Multicast Derivation
       - Fixed Prefix: `FF02::1:FF`
       - Appends last 24 bits (6 hex digits) of Unicast IP
