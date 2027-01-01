@@ -12,5 +12,6 @@
 * 📄 **[Linux Network Administration: Building Isolated DHCP Core Nodes](./linux-dhcp-dnsmasq-setup.md)**
 * 📄 **[Linux Network Administration: Interface IP & Route Management](./linux-ip-route-cheat-sheet.md)**
 * 📄 **[Linux Netplan Interface Configuration](./linux-netplan-configuration.md)**
+* 📄 **[Lenovo ThinkBook 16 G7 — VMware Workstation & EVE-NG Lab Optimization](./vm-and-eve-ng-lab-optimization.md)**
 * 📄 **[Windows PowerShell Advanced NetFirewall Configurations](./win-powershell-firewall-rules.md)**
 <!-- endtoc -->

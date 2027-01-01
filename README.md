@@ -34,6 +34,7 @@
 <li style="margin-bottom: 4px; font-size: 17px;">├── <a href="./cheat-sheets/linux-dhcp-dnsmasq-setup.md" style="font-weight: 600; font-size: 17px;">linux-dhcp-dnsmasq-setup.md</a> <span style="color: #cbd5e1; font-size: 17px;">... (Linux Network Administration: Building Isolated DHCP Core Nodes)</span></li>
 <li style="margin-bottom: 4px; font-size: 17px;">├── <a href="./cheat-sheets/linux-ip-route-cheat-sheet.md" style="font-weight: 600; font-size: 17px;">linux-ip-route-cheat-sheet.md</a> <span style="color: #cbd5e1; font-size: 17px;">... (Linux Network Administration: Interface IP & Route Management)</span></li>
 <li style="margin-bottom: 4px; font-size: 17px;">├── <a href="./cheat-sheets/linux-netplan-configuration.md" style="font-weight: 600; font-size: 17px;">linux-netplan-configuration.md</a> <span style="color: #cbd5e1; font-size: 17px;">... (Linux Netplan Interface Configuration)</span></li>
+<li style="margin-bottom: 4px; font-size: 17px;">├── <a href="./cheat-sheets/vm-and-eve-ng-lab-optimization.md" style="font-weight: 600; font-size: 17px;">vm-and-eve-ng-lab-optimization.md</a> <span style="color: #cbd5e1; font-size: 17px;">... (Lenovo ThinkBook 16 G7 — VMware Workstation & EVE-NG Lab Optimization)</span></li>
 <li style="margin-bottom: 4px; font-size: 17px;">├── <a href="./cheat-sheets/win-powershell-firewall-rules.md" style="font-weight: 600; font-size: 17px;">win-powershell-firewall-rules.md</a> <span style="color: #cbd5e1; font-size: 17px;">... (Windows PowerShell Advanced NetFirewall Configurations)</span></li>
 </ul>
 </details>
