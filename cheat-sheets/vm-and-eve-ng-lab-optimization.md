@@ -92,7 +92,7 @@ A complete tuning baseline for running nested QEMU/KVM network labs (Cisco vIOS,
   qemu_arch: x86_64
   qemu_nic: virtio-net-pci
   #qemu_options: -machine type=pc,accel=kvm -vga std -usbdevice tablet -boot order=cd -cpu host
-  #For headless telnetchanging qemu_options to "-machine type=pc,accel=kvm -vga none -cpu host"
+  #For headless telnet changing qemu_options to "-machine type=pc,accel=kvm -vga none -cpu host"
   #eliminates the unused virtual display adapter and USB tablet polling on every new Linux node.
   qemu_options: -machine type=pc,accel=kvm -vga none -cpu host
   ...
