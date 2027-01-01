@@ -1,4 +1,4 @@
-# Lenovo ThinkBook 16 G7 — VMware Workstation & EVE-NG Lab Optimization
+# VMware Workstation & EVE-NG Lab Optimization
 
 A complete tuning baseline for running nested QEMU/KVM network labs (Cisco vIOS, IOL, VPCS, and headless Lubuntu nodes) quietly and efficiently on Windows 10 + VMware Workstation.
 
@@ -77,21 +77,24 @@ A complete tuning baseline for running nested QEMU/KVM network labs (Cisco vIOS,
   * Disabled background `snapd` services and `apt-daily` / `motd-news` / `fstrim` timers.
   * Replaced the HWE desktop kernel with Ubuntu's slim VM kernel (`linux-image-virtual`), purged ~950 MB of unused drivers/headers, enabled `ttyS0` serial console, and committed changes permanently to the backing `qcow2` images (`qemu-img commit`).
 * **EVE-NG Default Linux Template (`/opt/unetlab/html/templates/amd/linux.yml` & `intel/linux.yml`):**
-  ```yaml
-  ---
-  type: qemu
-  description: Linux
-  name: Linux
-  cpulimit: 1
-  icon: Server-2D-Linux-S.svg
-  cpu: 1
-  ram: 512
-  ethernet: 2
-  console: telnet
-  shutdown: 1
-  qemu_arch: x86_64
-  qemu_nic: virtio-net-pci
-  # Strip virtual VGA adapter and USB tablet polling for headless Telnet nodes
-  qemu_options: -machine type=pc,accel=kvm -vga none -cpu host
-  ...
-  ```
+```yaml
+ ---
+type: qemu
+description: Linux
+name: Linux
+cpulimit: 1
+icon: Server-2D-Linux-S.svg
+cpu: 1
+ram: 512
+ethernet: 2
+console: telnet
+shutdown: 1
+qemu_arch: x86_64
+qemu_nic: virtio-net-pci
+#qemu_options: -machine type=pc,accel=kvm -vga std -usbdevice tablet -boot order=cd -cpu host
+
+#For headless telnet changing qemu_options to "-machine type=pc,accel=kvm -vga none -cpu host"
+# eliminates the unused virtual display adapter and USB tablet polling on every new Linux node.
+qemu_options: -machine type=pc,accel=kvm -vga none -cpu host
+...
+```
